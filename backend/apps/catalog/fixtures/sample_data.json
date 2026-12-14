@@ -1,0 +1,590 @@
+[
+{
+  "model": "catalog.category",
+  "pk": 1,
+  "fields": {
+    "created_at": "2026-12-12T19:57:29.809Z",
+    "updated_at": "2026-12-12T19:57:29.809Z",
+    "name": "Wire & Cable"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 2,
+  "fields": {
+    "created_at": "2026-12-12T19:57:37.352Z",
+    "updated_at": "2026-12-12T19:57:37.352Z",
+    "name": "Conduit & Fittings"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 3,
+  "fields": {
+    "created_at": "2026-12-12T19:57:46.711Z",
+    "updated_at": "2026-12-12T19:57:46.711Z",
+    "name": "Boxes & Enclosures"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 4,
+  "fields": {
+    "created_at": "2026-12-12T19:57:47.904Z",
+    "updated_at": "2026-12-12T19:57:47.904Z",
+    "name": "Breakers & Panels"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 5,
+  "fields": {
+    "created_at": "2026-12-12T19:57:49.214Z",
+    "updated_at": "2026-12-12T19:57:49.214Z",
+    "name": "Lighting"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 6,
+  "fields": {
+    "created_at": "2026-12-12T19:57:50.435Z",
+    "updated_at": "2026-12-12T19:57:50.435Z",
+    "name": "Wiring Devices"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 1,
+  "fields": {
+    "created_at": "2026-12-12T19:58:00.506Z",
+    "updated_at": "2026-12-12T19:58:00.506Z",
+    "name": "copper"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 2,
+  "fields": {
+    "created_at": "2026-12-12T19:58:01.851Z",
+    "updated_at": "2026-12-12T19:58:01.851Z",
+    "name": "aluminum"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 3,
+  "fields": {
+    "created_at": "2026-12-12T19:58:03.089Z",
+    "updated_at": "2026-12-12T19:58:03.089Z",
+    "name": "steel"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 4,
+  "fields": {
+    "created_at": "2026-12-12T19:58:04.420Z",
+    "updated_at": "2026-12-12T19:58:04.420Z",
+    "name": "pvc"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 5,
+  "fields": {
+    "created_at": "2026-12-12T19:58:05.764Z",
+    "updated_at": "2026-12-12T19:58:05.764Z",
+    "name": "indoor"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 6,
+  "fields": {
+    "created_at": "2026-12-12T19:58:07.102Z",
+    "updated_at": "2026-12-12T19:58:07.102Z",
+    "name": "outdoor"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 7,
+  "fields": {
+    "created_at": "2026-12-12T19:58:18.572Z",
+    "updated_at": "2026-12-12T19:58:18.572Z",
+    "name": "weatherproof"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 8,
+  "fields": {
+    "created_at": "2026-12-12T19:58:19.809Z",
+    "updated_at": "2026-12-12T19:58:19.809Z",
+    "name": "ul-listed"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 9,
+  "fields": {
+    "created_at": "2026-12-12T19:58:21.142Z",
+    "updated_at": "2026-12-12T19:58:21.142Z",
+    "name": "led"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 10,
+  "fields": {
+    "created_at": "2026-12-12T19:58:22.353Z",
+    "updated_at": "2026-12-12T19:58:22.353Z",
+    "name": "residential"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 11,
+  "fields": {
+    "created_at": "2026-12-12T19:58:23.601Z",
+    "updated_at": "2026-12-12T19:58:23.601Z",
+    "name": "commercial"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 12,
+  "fields": {
+    "created_at": "2026-12-12T19:58:24.920Z",
+    "updated_at": "2026-12-12T19:58:24.920Z",
+    "name": "dimmable"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 1,
+  "fields": {
+    "created_at": "2026-12-12T19:59:40.410Z",
+    "updated_at": "2026-12-12T19:59:40.410Z",
+    "name": "THHN Copper Building Wire 12 AWG",
+    "sku": "WC-THHN-12",
+    "description": "Solid copper conductor with PVC insulation and a nylon jacket, 500 ft spool. Rated 600 V for dry and wet locations when pulled through conduit.",
+    "price": "129.00",
+    "category": 1,
+    "tags": [
+      11,
+      1,
+      5,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 2,
+  "fields": {
+    "created_at": "2026-12-12T20:00:02.922Z",
+    "updated_at": "2026-12-12T20:00:02.922Z",
+    "name": "NM-B Sheathed Cable 14/2 with Ground",
+    "sku": "WC-NMB-142",
+    "description": "Non-metallic sheathed cable with two insulated copper conductors and a bare ground, 250 ft coil. For indoor branch circuits in houses and apartments.",
+    "price": "89.95",
+    "category": 1,
+    "tags": [
+      1,
+      5,
+      10,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 3,
+  "fields": {
+    "created_at": "2026-12-12T20:00:49.260Z",
+    "updated_at": "2026-12-12T20:00:49.260Z",
+    "name": "UF-B Direct Burial Cable 12/2",
+    "sku": "WC-UFB-122",
+    "description": "Underground feeder cable with copper conductors and a sunlight-resistant gray jacket, 100 ft. Rated for direct burial to outdoor lights, pumps and outbuildings.",
+    "price": "112.50",
+    "category": 1,
+    "tags": [
+      1,
+      6,
+      10,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 4,
+  "fields": {
+    "created_at": "2026-12-12T20:00:50.756Z",
+    "updated_at": "2026-12-12T20:00:50.756Z",
+    "name": "XHHW-2 Aluminum Feeder Cable 4/0",
+    "sku": "WC-XHHW-40",
+    "description": "Compact stranded aluminum conductor with cross-linked polyethylene insulation, priced per foot. Lightweight feeder for service entrances and long outdoor runs.",
+    "price": "3.85",
+    "category": 1,
+    "tags": [
+      2,
+      11,
+      6
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 5,
+  "fields": {
+    "created_at": "2026-12-12T20:00:52.254Z",
+    "updated_at": "2026-12-12T20:00:52.254Z",
+    "name": "Schedule 40 PVC Conduit 3/4 in x 10 ft",
+    "sku": "CF-PVC40-075",
+    "description": "Rigid non-metallic conduit, sunlight resistant, for exposed outdoor runs and underground use. Joins with solvent-cement couplings.",
+    "price": "6.48",
+    "category": 2,
+    "tags": [
+      6,
+      4,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 6,
+  "fields": {
+    "created_at": "2026-12-12T20:01:19.492Z",
+    "updated_at": "2026-12-12T20:01:19.492Z",
+    "name": "EMT Conduit 1/2 in x 10 ft",
+    "sku": "CF-EMT-050",
+    "description": "Galvanized steel electrical metallic tubing for exposed indoor runs in commercial buildings. Bends cleanly with a hand bender.",
+    "price": "9.12",
+    "category": 2,
+    "tags": [
+      11,
+      5,
+      3
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 7,
+  "fields": {
+    "created_at": "2026-12-12T20:01:20.992Z",
+    "updated_at": "2026-12-12T20:01:20.992Z",
+    "name": "Liquidtight Flexible Conduit 1/2 in x 25 ft",
+    "sku": "CF-LFMC-050",
+    "description": "Flexible steel core with a PVC jacket that seals out water and oil. Used for the last few feet to outdoor equipment such as air conditioning units.",
+    "price": "38.75",
+    "category": 2,
+    "tags": [
+      6,
+      3,
+      7
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 8,
+  "fields": {
+    "created_at": "2026-12-12T20:01:22.492Z",
+    "updated_at": "2026-12-12T20:01:22.492Z",
+    "name": "EMT Set-Screw Coupling 1/2 in, 25 Pack",
+    "sku": "CF-EMT-SSC-050",
+    "description": "Zinc die-cast couplings that join two lengths of EMT with a set screw. For dry indoor locations only.",
+    "price": "11.40",
+    "category": 2,
+    "tags": [
+      11,
+      5,
+      3
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 9,
+  "fields": {
+    "created_at": "2026-12-12T20:01:23.991Z",
+    "updated_at": "2026-12-12T20:01:23.991Z",
+    "name": "Weatherproof Box, 1-Gang, 3 Outlets",
+    "sku": "BE-WP-1G",
+    "description": "Die-cast aluminum outlet box with threaded hubs and a gasketed cover mount. Keeps rain out of outdoor receptacles and switches.",
+    "price": "7.95",
+    "category": 3,
+    "tags": [
+      2,
+      6,
+      8,
+      7
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 10,
+  "fields": {
+    "created_at": "2026-12-12T20:01:50.488Z",
+    "updated_at": "2026-12-12T20:01:50.488Z",
+    "name": "Old Work Switch Box, 1-Gang",
+    "sku": "BE-OW-1G",
+    "description": "Plastic box with swing-out clamps for adding a switch or outlet to existing drywall without opening the wall.",
+    "price": "1.29",
+    "category": 3,
+    "tags": [
+      5,
+      4,
+      10
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 11,
+  "fields": {
+    "created_at": "2026-12-12T20:01:51.997Z",
+    "updated_at": "2026-12-12T20:01:51.997Z",
+    "name": "4 in Square Steel Junction Box",
+    "sku": "BE-JB-4SQ",
+    "description": "Galvanized steel box, 2-1/8 in deep, with knockouts for conduit and cable. A splice point for branch circuits above ceilings.",
+    "price": "3.65",
+    "category": 3,
+    "tags": [
+      11,
+      5,
+      3,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 12,
+  "fields": {
+    "created_at": "2026-12-12T20:01:53.485Z",
+    "updated_at": "2026-12-12T20:01:53.485Z",
+    "name": "NEMA 3R Enclosure 12 x 10 x 6 in",
+    "sku": "BE-N3R-121006",
+    "description": "Powder-coated steel enclosure with a hinged door and padlock hasp. Protects controls and terminal blocks from rain and sleet outdoors.",
+    "price": "64.00",
+    "category": 3,
+    "tags": [
+      11,
+      6,
+      3,
+      7
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 13,
+  "fields": {
+    "created_at": "2026-12-12T20:01:54.947Z",
+    "updated_at": "2026-12-12T20:01:54.947Z",
+    "name": "20 A Single-Pole Circuit Breaker",
+    "sku": "BP-CB-1P20",
+    "description": "Plug-on thermal-magnetic breaker that protects a 120 V branch circuit from overload and short circuit.",
+    "price": "8.99",
+    "category": 4,
+    "tags": [
+      10,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 14,
+  "fields": {
+    "created_at": "2026-12-12T20:02:22.764Z",
+    "updated_at": "2026-12-12T20:02:22.764Z",
+    "name": "20 A GFCI Circuit Breaker",
+    "sku": "BP-GFCI-1P20",
+    "description": "Ground-fault breaker that trips on leakage current, protecting bathroom, kitchen and outdoor circuits from shock.",
+    "price": "46.50",
+    "category": 4,
+    "tags": [
+      10,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 15,
+  "fields": {
+    "created_at": "2026-12-12T20:02:24.256Z",
+    "updated_at": "2026-12-12T20:02:24.256Z",
+    "name": "100 A Main Breaker Load Center, 20 Spaces",
+    "sku": "BP-LC-100M",
+    "description": "Indoor panel with a 100 A main breaker and copper bus bars, with 20 spaces for branch circuit breakers.",
+    "price": "189.00",
+    "category": 4,
+    "tags": [
+      1,
+      5,
+      10,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 16,
+  "fields": {
+    "created_at": "2026-12-12T20:02:25.755Z",
+    "updated_at": "2026-12-12T20:02:25.755Z",
+    "name": "200 A Outdoor Load Center, 40 Spaces",
+    "sku": "BP-LC-200O",
+    "description": "Rainproof panel with a 200 A main breaker and copper bus for a new service, with 40 spaces. Mounts on an exterior wall.",
+    "price": "349.00",
+    "category": 4,
+    "tags": [
+      1,
+      6,
+      8,
+      7
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 17,
+  "fields": {
+    "created_at": "2026-12-12T20:02:27.222Z",
+    "updated_at": "2026-12-12T20:02:27.222Z",
+    "name": "LED Wall Pack 40 W",
+    "sku": "LT-WP-40",
+    "description": "Die-cast aluminum housing with a 5000 K LED array, 4,800 lumens. Lights building perimeters and loading docks; photocell included.",
+    "price": "89.00",
+    "category": 5,
+    "tags": [
+      11,
+      9,
+      6,
+      7
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 18,
+  "fields": {
+    "created_at": "2026-12-12T20:04:23.511Z",
+    "updated_at": "2026-12-12T20:04:23.511Z",
+    "name": "LED Recessed Downlight 6 in",
+    "sku": "LT-DL-6",
+    "description": "Slim canless downlight with selectable color temperature from 2700 K to 5000 K. Installs in drywall ceilings with spring clips.",
+    "price": "14.25",
+    "category": 5,
+    "tags": [
+      12,
+      5,
+      9,
+      10
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 19,
+  "fields": {
+    "created_at": "2026-12-12T20:04:25.018Z",
+    "updated_at": "2026-12-12T20:04:25.018Z",
+    "name": "LED Troffer 2 x 4 ft",
+    "sku": "LT-TR-24",
+    "description": "Flat panel for drop ceilings, 5,000 lumens at 4000 K with 0-10 V dimming. Replaces fluorescent troffers in offices.",
+    "price": "72.00",
+    "category": 5,
+    "tags": [
+      11,
+      12,
+      5,
+      9
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 20,
+  "fields": {
+    "created_at": "2026-12-12T20:04:26.507Z",
+    "updated_at": "2026-12-12T20:04:26.507Z",
+    "name": "LED Flood Light with Motion Sensor",
+    "sku": "LT-FL-MS",
+    "description": "Twin-head security light with an adjustable motion sensor and dusk-to-dawn photocell. For garages, driveways and yards.",
+    "price": "54.95",
+    "category": 5,
+    "tags": [
+      9,
+      6,
+      10,
+      7
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 21,
+  "fields": {
+    "created_at": "2026-12-12T20:04:27.986Z",
+    "updated_at": "2026-12-12T20:04:27.986Z",
+    "name": "20 A Tamper-Resistant Duplex Receptacle",
+    "sku": "WD-TR-20",
+    "description": "Tamper-resistant outlet with shutters that block objects other than plugs, required in new dwelling units. Back and side wiring.",
+    "price": "3.49",
+    "category": 6,
+    "tags": [
+      5,
+      10,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 22,
+  "fields": {
+    "created_at": "2026-12-12T20:04:43.530Z",
+    "updated_at": "2026-12-12T20:04:43.530Z",
+    "name": "Weather-Resistant GFCI Receptacle 20 A",
+    "sku": "WD-GFCI-WR20",
+    "description": "Ground-fault outlet with a weather-resistant face and corrosion-resistant contacts for outdoor and damp locations. Self-tests with an indicator light.",
+    "price": "24.99",
+    "category": 6,
+    "tags": [
+      6,
+      10,
+      8,
+      7
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 23,
+  "fields": {
+    "created_at": "2026-12-12T20:04:44.984Z",
+    "updated_at": "2026-12-12T20:04:44.984Z",
+    "name": "LED Dimmer Switch, Single-Pole",
+    "sku": "WD-DIM-1P",
+    "description": "Slide dimmer compatible with dimmable LED and incandescent loads, up to 150 W of LED. No neutral wire required.",
+    "price": "19.50",
+    "category": 6,
+    "tags": [
+      12,
+      5,
+      9,
+      10
+    ]
+  }
+}
+]

@@ -1,0 +1,53 @@
+#!/bin/sh
+# Runs `make format` and adds the fixes to the commit. Installed by `make hooks`;
+# skip it once with `git commit --no-verify`.
+
+set -eu
+cd "$(git rev-parse --show-toplevel)"
+
+staged=$(git diff --cached --name-only --diff-filter=ACMR -- backend frontend)
+[ -n "$staged" ] || exit 0
+
+# The formatters run in the containers. If the stack is down, let the commit
+# through; CI checks formatting anyway.
+running=$(docker compose ps --status running --services 2>/dev/null || true)
+for service in backend frontend; do
+  if ! printf '%s\n' "$running" | grep -qx "$service"; then
+    echo "pre-commit: the $service container isn't running, so formatting was skipped." >&2
+    echo "pre-commit: run 'make up', then 'make format', to format before CI checks it." >&2
+    exit 0
+  fi
+done
+
+# Partly staged files (git add -p), with a hash of each from before formatting.
+partly_staged=$(git diff --name-only -- $staged)
+before=""
+for file in $partly_staged; do
+  before="$before$file $(git hash-object -- "$file")
+"
+done
+
+echo "pre-commit: make format"
+if ! make --no-print-directory format >/dev/null; then
+  echo "pre-commit: 'make format' failed (ruff reports problems it can't fix); see 'make lint'." >&2
+  exit 1
+fi
+
+# Fully staged files take the fixes. Adding them to a partly staged file would
+# also add its unstaged edits, so if the formatter touched one, stop.
+blocked=""
+for file in $(git diff --name-only -- $staged); do
+  if printf '%s\n' "$partly_staged" | grep -qxF "$file"; then
+    if ! printf '%s' "$before" | grep -qxF "$file $(git hash-object -- "$file")"; then
+      blocked="$blocked $file"
+    fi
+  else
+    git add -- "$file"
+  fi
+done
+
+if [ -n "$blocked" ]; then
+  echo "pre-commit: the formatter changed partly staged files:$blocked" >&2
+  echo "pre-commit: review and stage them, then commit again." >&2
+  exit 1
+fi
